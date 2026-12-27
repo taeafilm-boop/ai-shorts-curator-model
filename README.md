@@ -32,6 +32,23 @@
 | **Outcome** | *설계 · 프레임워크 단계 — 성과 수치는 파일럿 실측 후 반영* |
 | **Next Hypothesis** | ① 메타밈 결합(밍글) 콘텐츠가 일반 소구점 콘텐츠보다 클릭 · 전환을 높인다 ② 노출 베이스와 성과 베이스의 비중에 따라 콘텐츠 품질 · 어뷰징이 달라진다 ③ 상품당 멀티 버전 A/B 생성이 전환을 높인다 |
 
+### 🇰🇷 한국어 핵심 요약
+
+* **한 줄 정의** — 셀러가 신청한 상품의 **소구점 × 최근 메타밈**을 결합(**밍글**)해 **AI 쇼츠**를 자동 생성·검수·노출하고, **노출 베이스 + 성과(수수료) 베이스**로 정산하는 콘텐츠 커머스 제휴 프로그램
+* **누구의 어떤 문제를** — 인플루언서 섭외·단가·제작 리드타임 때문에 노출 기회가 없는 소형 브랜드·신상품, 콘텐츠 제작 역량이 부족한 셀러, 크리에이터 공급에 묶인 플랫폼의 숏폼 지면
+* **어떻게 푸는가** — 신청 → 메타밈 매칭(밍글) → AI 생성 → 2단계 검수(자동 모더레이션 + 브랜드·운영자 승인) → 숏폼·상품 상세·피드 노출 → 성과 트래킹 → 하이브리드 정산
+* **PO가 정의한 것** — 참여 구조, 메타밈 풀·안전 등급, 밍글 로직, 가드레일(저작권·초상권·허위과장·어뷰징), 노출 지면과 랭킹, 어트리뷰션 원칙, 정산 구조, KPI 프레임워크, 파일럿 체크리스트
+* **다음 단계** — ① 밍글 콘텐츠의 클릭·전환 우위 ② 정산 비중에 따른 품질·어뷰징 ③ 멀티 버전 A/B 검증 *(수수료율·단가는 양사 협의 항목 · 비공개)*
+
+> **EN · TL;DR** — An anonymized PO case study for an AI shorts curator program: sellers' product selling points are combined ("mingled") with recent meta-memes to auto-generate, review and distribute AI shorts, settled on a hybrid of exposure-base and performance (commission) base. Covers participation model, guardrails (copyright, likeness, ad disclosure), ranking & attribution, settlement and KPI design. No commercial terms, no invented numbers.
+
+### 📚 문서 네비게이션
+
+| 문서 | 담는 내용 | 언제 보나 |
+| :--- | :--- | :--- |
+| **이 README** | 0 한눈에 보기 · Why Commerce · 1 Problem · 2 핵심 콘셉트 · 3 신청→밍글→생성·검수→노출·정산 플로우 · 4 기존 인플루언서 방식과 비교 · 5 가드레일 · 6 정산 구조 · 7 KPI 프레임워크 · 8 PO 실행 체크리스트 · 9 PO 역량 | 전체 맥락을 처음부터 훑을 때 |
+| [`docs/workflow-and-architecture.md`](docs/workflow-and-architecture.md) | 설계 원칙 · 전체 아키텍처 · 시퀀스 · 메타밈 매칭(밍글) 로직 · AI 쇼츠 생성 파이프라인 · 검수·가드레일 · 노출 지면과 랭킹 · 성과 트래킹·어트리뷰션 · 정산 구조 · 개념 데이터 모델 · 상태 모델 · 연동·API 체크리스트 · KPI·실험 · PO 실행 체크리스트 · 오픈 이슈·리스크 | 파이프라인과 정산·가드레일을 상세히 설계할 때 |
+
 ---
 
 ## 💼 Why Commerce & Expected Impact — 왜 커머스 플랫폼이 이걸 해야 하나
